@@ -28,21 +28,38 @@ from xgboost import XGBClassifier
 
 DATA_PATH = "data/processed/bitcoin_features.csv"
 
-FEATURES = [
-    "log_return_lag_1", "log_return_lag_2",
-    "log_return_lag_3", "log_return_lag_5",
-    "log_return_lag_7", "log_return_lag_14",
-    "sma_ratio_7", "sma_ratio_14",
-    "sma_ratio_30", "sma_ratio_50",
-    "ema_ratio_12_26", "rsi_14",
-    "macd_ratio", "macd_histogram",
-    "volatility_7", "volatility_14",
-    "volatility_30", "annualized_volatility_30",
-    "momentum_7", "momentum_14",
-    "momentum_30", "volume_change",
-    "volume_ma_7_ratio", "log_volume"
-]
 
+    
+FEATURES = [
+    "return_lag_1",
+    "return_lag_2",
+    "return_lag_3",
+    "return_lag_5",
+    "return_lag_7",
+    "return_lag_14",
+
+    "sma_ratio_7",
+    "sma_ratio_14",
+    "sma_ratio_30",
+    "sma_ratio_50",
+
+    "ema_ratio",
+    "rsi_14",
+    "macd_ratio",
+    "macd_histogram",
+
+    "volatility_7",
+    "volatility_14",
+    "volatility_30",
+    "annualized_volatility_30",
+
+    "momentum_7",
+    "momentum_14",
+    "momentum_30",
+
+    "volume_change",
+    "log_volume"
+]
 RANDOM_STATE = 42
 
 
