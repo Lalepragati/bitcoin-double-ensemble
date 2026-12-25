@@ -17,7 +17,7 @@ os.makedirs("results/figures", exist_ok=True)
 
 # Load saved results
 files = {
-    "Baseline": "results/metrics/baseline_results.csv",
+    "Baseline": "results/metrics/stacking_base_predictions",
     "Double Ensemble": "results/metrics/double_ensemble_results.csv",
     "Stacking": "results/metrics/stacking_ensemble_results.csv"
 }
