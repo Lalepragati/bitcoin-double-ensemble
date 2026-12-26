@@ -17,7 +17,7 @@ os.makedirs("results/figures", exist_ok=True)
 
 # Load saved results
 files = {
-    "Baseline": "results/metrics/stacking_base_predictions.csv",
+    "Baseline": "results/metrics/baseline_results.csv",
     "Double Ensemble": "results/metrics/double_ensemble_results.csv",
     "Stacking": "results/metrics/stacking_ensemble_results.csv"
 }
@@ -69,6 +69,7 @@ for metric in metrics:
     plt.ylabel(metric.upper())
     plt.xticks(rotation=30, ha="right")
     plt.tight_layout()
+
     plt.savefig(
         f"results/figures/comparison_{metric}.png",
         dpi=300
