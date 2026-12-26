@@ -69,7 +69,6 @@ for metric in metrics:
     plt.ylabel(metric.upper())
     plt.xticks(rotation=30, ha="right")
     plt.tight_layout()
-
     plt.savefig(
         f"results/figures/comparison_{metric}.png",
         dpi=300
