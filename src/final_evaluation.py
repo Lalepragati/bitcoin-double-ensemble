@@ -6,7 +6,6 @@ Now we'll compare your three approaches:
 3. Stacking Ensemble
 ."""
 
-
 import os
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -64,7 +63,6 @@ for metric in metrics:
         + comparison["model"].astype(str),
         comparison[metric]
     )
-
     plt.title(f"Model Comparison - {metric.upper()}")
     plt.ylabel(metric.upper())
     plt.xticks(rotation=30, ha="right")
